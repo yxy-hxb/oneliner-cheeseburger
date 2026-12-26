@@ -1,7 +1,7 @@
 from pathlib import Path
 
 
-RECIPE = "Sear a thin 45 g beef patty, flip, melt a slice of American cheese on top and tuck it in a soft toasted bun with dill pickles, diced onion, ketchup and mustard."
+RECIPE = "Sear a thin 45 g beef patty, flip and melt a slice of American cheese on top; stack on a soft plain bun with two pickle chips, diced onion, ketchup and mustard."
 
 
 if __name__ == "__main__":
